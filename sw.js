@@ -63,19 +63,23 @@ async function networkFirst(event, req) {
       }
       return res;
     });
+  // The saved copy of this exact page or file (e.g. app.js?v=12 offline, saved as app.js).
   const saved = cache.match(req)
-    .then((hit) => hit || cache.match(req, { ignoreSearch: true })) // e.g. app.js?v=12 offline, saved as app.js
-    .then((hit) => hit || (req.mode === 'navigate' ? cache.match(SCOPE) : undefined));
+    .then((hit) => hit || cache.match(req, { ignoreSearch: true }));
   // Prefer the network; fall back to the saved copy if offline or very slow.
   const slow = new Promise((resolve) => setTimeout(resolve, SLOW_MS, 'slow'));
   try {
     const first = await Promise.race([network, slow]);
     if (first !== 'slow') return first;
+    // Slow, not offline: use a saved copy of this same page only. Never swap in the
+    // app's start page here, or a multi-page site shows the wrong page while it waits.
     const hit = await saved;
     if (hit) { event.waitUntil(network.catch(() => {})); return hit; }
     return await network;
   } catch (err) {
-    const hit = await saved;
+    // Offline: this page's saved copy, else (for a page visit) the app's start page,
+    // so a single-page app still opens on any route.
+    const hit = (await saved) || (nav ? await cache.match(SCOPE) : undefined);
     if (hit) return hit;
     throw err;
   }
