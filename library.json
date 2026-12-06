@@ -293,8 +293,8 @@
   {
    "added": 1796589480000,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000001-upright-mxcewzed.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Strategy & Sim",
@@ -307,7 +307,7 @@
    "status": "played",
    "steamId": "246420",
    "title": "Kingdom Rush",
-   "updated": 1796589480000,
+   "updated": 1796596074805,
    "wikidataId": null,
    "year": 2011
   },
@@ -330,7 +330,8 @@
    "title": "Cube Escape: Seasons",
    "updated": 1796589480001,
    "wikidataId": null,
-   "year": 2015
+   "year": 2015,
+   "coverLookup": 1
   },
   {
    "added": 1796589480002,
@@ -351,7 +352,8 @@
    "title": "Cube Escape: The Lake",
    "updated": 1796589480002,
    "wikidataId": null,
-   "year": 2015
+   "year": 2015,
+   "coverLookup": 1
   },
   {
    "added": 1796589480003,
@@ -372,7 +374,8 @@
    "title": "Cube Escape: Arles",
    "updated": 1796589480003,
    "wikidataId": null,
-   "year": 2015
+   "year": 2015,
+   "coverLookup": 1
   },
   {
    "added": 1796589480004,
@@ -393,7 +396,8 @@
    "title": "Cube Escape: Harvey's Box",
    "updated": 1796589480004,
    "wikidataId": null,
-   "year": 2015
+   "year": 2015,
+   "coverLookup": 1
   },
   {
    "added": 1796589480005,
@@ -414,7 +418,8 @@
    "title": "Cube Escape: Case 23",
    "updated": 1796589480005,
    "wikidataId": null,
-   "year": 2015
+   "year": 2015,
+   "coverLookup": 1
   },
   {
    "added": 1796589480006,
@@ -435,7 +440,8 @@
    "title": "Cube Escape: The Mill",
    "updated": 1796589480006,
    "wikidataId": null,
-   "year": 2015
+   "year": 2015,
+   "coverLookup": 1
   },
   {
    "added": 1796589480007,
@@ -456,7 +462,8 @@
    "title": "Cube Escape: Birthday",
    "updated": 1796589480007,
    "wikidataId": null,
-   "year": 2016
+   "year": 2016,
+   "coverLookup": 1
   },
   {
    "added": 1796589480008,
@@ -477,7 +484,8 @@
    "title": "Cube Escape: Theatre",
    "updated": 1796589480008,
    "wikidataId": null,
-   "year": 2016
+   "year": 2016,
+   "coverLookup": 1
   },
   {
    "added": 1796589480009,
@@ -498,13 +506,14 @@
    "title": "Cube Escape: The Cave",
    "updated": 1796589480009,
    "wikidataId": null,
-   "year": 2017
+   "year": 2017,
+   "coverLookup": 1
   },
   {
    "added": 1796589480010,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000011-upright-mxcex10q.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -517,15 +526,15 @@
    "status": "played",
    "steamId": "909080",
    "title": "Cube Escape: Paradox",
-   "updated": 1796589480010,
+   "updated": 1796596076906,
    "wikidataId": null,
    "year": 2018
   },
   {
    "added": 1796589480011,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000012-upright-mxcex16l.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -538,15 +547,15 @@
    "status": "played",
    "steamId": "1145960",
    "title": "The White Door",
-   "updated": 1796589480011,
+   "updated": 1796596077117,
    "wikidataId": null,
    "year": 2020
   },
   {
    "added": 1796589480012,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000013-upright-mxcex1ce.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -559,15 +568,15 @@
    "status": "played",
    "steamId": "1281800",
    "title": "Samsara Room",
-   "updated": 1796589480012,
+   "updated": 1796596077327,
    "wikidataId": null,
    "year": 2020
   },
   {
    "added": 1796589480013,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000014-upright-mxcex1hi.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -580,15 +589,15 @@
    "status": "played",
    "steamId": "2291850",
    "title": "Underground Blossom",
-   "updated": 1796589480013,
+   "updated": 1796596077510,
    "wikidataId": null,
    "year": 2023
   },
   {
    "added": 1796589480014,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000015-upright-mxcex1mc.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -601,15 +610,15 @@
    "status": "played",
    "steamId": "3472550",
    "title": "The Mr. Rabbit Magic Show",
-   "updated": 1796589480014,
+   "updated": 1796596077684,
    "wikidataId": null,
    "year": 2025
   },
   {
    "added": 1796589480015,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000016-upright-mxcex1so.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -622,15 +631,15 @@
    "status": "played",
    "steamId": "831570",
    "title": "ISOLAND",
-   "updated": 1796589480015,
+   "updated": 1796596077912,
    "wikidataId": null,
    "year": 2016
   },
   {
    "added": 1796589480016,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000017-upright-mxcex1xw.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -643,15 +652,15 @@
    "status": "played",
    "steamId": "823580",
    "title": "ISOLAND 2: Ashes of Time",
-   "updated": 1796589480016,
+   "updated": 1796596078100,
    "wikidataId": null,
    "year": 2018
   },
   {
    "added": 1796589480017,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000018-upright-mxcex290.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -664,15 +673,15 @@
    "status": "played",
    "steamId": "1249010",
    "title": "ISOLAND 3: Dust of the Universe",
-   "updated": 1796589480017,
+   "updated": 1796596078500,
    "wikidataId": null,
    "year": 2020
   },
   {
    "added": 1796589480018,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000019-upright-mxcex2i4.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -685,15 +694,15 @@
    "status": "played",
    "steamId": "2700230",
    "title": "ISOLAND 4: The Anchor of Memory",
-   "updated": 1796589480018,
+   "updated": 1796596078828,
    "wikidataId": null,
    "year": 2023
   },
   {
    "added": 1796589480019,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000020-upright-mxcex2uc.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -706,15 +715,15 @@
    "status": "played",
    "steamId": "1307380",
    "title": "ISOLAND: The Amusement Park",
-   "updated": 1796589480019,
+   "updated": 1796596079268,
    "wikidataId": null,
    "year": 2020
   },
   {
    "added": 1796589480020,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000021-upright-mxcex2yu.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Point & Click",
@@ -727,15 +736,15 @@
    "status": "played",
    "steamId": "3081060",
    "title": "ISOLAND: Pumpkin Town",
-   "updated": 1796589480020,
+   "updated": 1796596079430,
    "wikidataId": null,
    "year": 2025
   },
   {
    "added": 1796589480021,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/05093157-2214-4de9-a0f1-000000000022-upright-mxcex34c.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "Adventure",
@@ -748,7 +757,7 @@
    "status": "played",
    "steamId": "2366980",
    "title": "Thank Goodness You're Here!",
-   "updated": 1796589480021,
+   "updated": 1796596079629,
    "wikidataId": null,
    "year": 2024
   }
