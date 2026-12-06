@@ -268,6 +268,27 @@
    "updated": 1793963624323,
    "wikidataId": "Q135064762",
    "year": 2024
+  },
+  {
+   "added": 1796589400574,
+   "coverCustom": false,
+   "coverPath": null,
+   "coverUpright": false,
+   "finished": "",
+   "format": "digital",
+   "genre": "RPG",
+   "genreChecked": true,
+   "id": "0dbd307b-31d2-46d5-ae6d-e37823f6a8f9",
+   "notes": "",
+   "platform": "Mac",
+   "rating": null,
+   "sourcePage": "The Elder Scrolls V: Skyrim",
+   "status": "played",
+   "steamId": null,
+   "title": "The Elder Scrolls V: Skyrim",
+   "updated": 1796589400574,
+   "wikidataId": null,
+   "year": 2011
   }
  ]
 }
