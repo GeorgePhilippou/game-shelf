@@ -272,8 +272,8 @@
   {
    "added": 1796589400574,
    "coverCustom": false,
-   "coverPath": null,
-   "coverUpright": false,
+   "coverPath": "covers/0dbd307b-31d2-46d5-ae6d-e37823f6a8f9-upright-mxcaz27z.jpg",
+   "coverUpright": true,
    "finished": "",
    "format": "digital",
    "genre": "RPG",
@@ -284,9 +284,9 @@
    "rating": null,
    "sourcePage": "The Elder Scrolls V: Skyrim",
    "status": "played",
-   "steamId": null,
+   "steamId": "489830",
    "title": "The Elder Scrolls V: Skyrim",
-   "updated": 1796589400574,
+   "updated": 1796589453311,
    "wikidataId": null,
    "year": 2011
   }
