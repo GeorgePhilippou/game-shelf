@@ -427,9 +427,19 @@ function renderCover() {
   const preview = $('coverPreview');
   const save = $('saveCover');
   const src = coverSrc(draft);
-  preview.replaceChildren(src
-    ? coverImage(draft, `Cover of ${draft.title}`)
-    : blankCover(draft.title || 'No cover yet'));
+  if (src) {
+    const button = el('button', {
+      type: 'button',
+      className: 'cover-zoom-trigger',
+    });
+    button.setAttribute('aria-label', `Enlarge cover for ${draft.title}`);
+    button.append(coverImage(draft, ''));
+    button.append(el('span', { textContent: 'Enlarge cover' }));
+    button.addEventListener('click', () => openCoverZoom(draft));
+    preview.replaceChildren(button);
+  } else {
+    preview.replaceChildren(blankCover(draft.title || 'No cover yet'));
+  }
   save.hidden = !src;
   if (src) {
     save.href = src;
@@ -438,6 +448,15 @@ function renderCover() {
   const source = $('sourceLink');
   source.hidden = !draft.sourcePage;
   if (draft.sourcePage) source.href = `https://en.wikipedia.org/wiki/${encodeURIComponent(draft.sourcePage.replace(/ /g, '_'))}`;
+}
+
+function openCoverZoom(game) {
+  if (!coverSrc(game)) return;
+  const dialog = $('coverZoom');
+  if (dialog.open) return;
+  $('coverZoomTitle').textContent = game.title;
+  $('coverZoomArt').replaceChildren(coverImage(game, `Cover of ${game.title}`));
+  dialog.showModal();
 }
 
 function renderStars() {
@@ -755,6 +774,9 @@ async function start() {
     showStep('form');
     $('fTitle').focus();
   });
+  const coverZoom = $('coverZoom');
+  $('closeCoverZoom').addEventListener('click', () => coverZoom.close());
+  coverZoom.addEventListener('close', () => $('coverZoomArt').replaceChildren());
   $('findCover').addEventListener('click', () => {
     readForm();
     coverOnly = true;

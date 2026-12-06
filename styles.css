@@ -273,3 +273,25 @@ dialog::backdrop { background: rgba(70, 45, 25, .42); }
   .star { font-size: 22px; padding: 3px 1px; }
 }
 @media (prefers-reduced-motion: reduce) { .box { transition: none; } }
+
+/* A full cover without changing the shelf's usual click-to-open behaviour. */
+.cover-zoom-trigger {
+  display: block; width: 100%; padding: 0; border: 0; border-radius: inherit;
+  color: var(--ink); background: var(--back); text-align: center; cursor: zoom-in;
+}
+.cover-zoom-trigger span:not(.blank) {
+  display: block; padding: 7px 4px; background: var(--surface);
+  font-size: 14px; font-weight: 800;
+}
+.cover-zoom-trigger:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+#coverZoom { width: min(560px, calc(100% - 24px)); }
+#coverZoom::backdrop { background: rgba(20, 15, 12, .63); }
+#coverZoom .dlg-head { gap: 12px; }
+#coverZoom .dlg-head h2 { overflow-wrap: anywhere; }
+#closeCoverZoom { flex: none; }
+#coverZoomArt { position: relative; display: grid; place-items: center; }
+#coverZoomArt img {
+  display: block; width: 100%; max-height: 72vh; max-height: 72dvh;
+  object-fit: contain; border-radius: 6px;
+}
+#coverZoomArt .blank { position: relative; inset: auto; width: min(280px, 100%); aspect-ratio: 2 / 3; }
